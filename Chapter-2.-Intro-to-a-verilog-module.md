@@ -16,7 +16,7 @@ Using the verilog code window on WebFPGA site, enter the following.
 ```verilog
 module fpga_top(input WF_BUTTON, output WF_LED);
     
-    assign WF_LED = ~WF_BUTTON;
+    assign WF_LED = WF_BUTTON;
     
 endmodule
 ```
